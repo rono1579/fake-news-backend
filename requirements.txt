@@ -1,0 +1,7 @@
+flask
+flask-cors
+pymongo
+python-dotenv
+scikit-learn
+joblib
+(Later, you’ll add libraries like transformers or tensorflow when you expand to NLP models.)

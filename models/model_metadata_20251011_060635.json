@@ -1,0 +1,29 @@
+{
+  "timestamp": "20251011_060635",
+  "metrics": {
+    "accuracy": 0.9966666666666667,
+    "auc_score": 0.9999444444444445,
+    "cv_mean": 0.99875,
+    "cv_std": 0.0016666666666666607,
+    "confusion_matrix": [
+      [
+        298,
+        2
+      ],
+      [
+        0,
+        300
+      ]
+    ]
+  },
+  "model_type": "StackingClassifier",
+  "feature_engineering": "TF-IDF + CountVectorizer + TruncatedSVD",
+  "algorithms": [
+    "RandomForest",
+    "SVM",
+    "PassiveAggressive",
+    "KNN",
+    "XGBoost"
+  ],
+  "preprocessing": "Text Cleaning + SMOTE + Dimensionality Reduction"
+}
